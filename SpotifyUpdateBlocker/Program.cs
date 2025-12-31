@@ -1,5 +1,4 @@
-﻿using System;
-using SpotifyUpdateBlocker.Services;
+﻿using SpotifyUpdateBlocker.Services;
 using SpotifyUpdateBlocker.Support;
 
 if (!OperatingSystem.IsWindows())
